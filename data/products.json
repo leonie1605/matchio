@@ -1,0 +1,288 @@
+[
+  {
+    "barcode": "4008400401621",
+    "name": "Nutella",
+    "brand": "Ferrero, Nutella",
+    "ingredients": "Zucker, Palmöl, HASELNÜSSE (13%). MAGERMILCHPULVER (8,7%), fettarmer Kakao (7,4%), Emulgator Lecithine (SOJA), Vanillin.",
+    "allergens": [
+      "en:milk",
+      "en:nuts",
+      "en:soybeans"
+    ],
+    "traces": [],
+    "source_url": "https://world.openfoodfacts.org/product/4008400401621"
+  },
+  {
+    "barcode": "4008400402222",
+    "name": "Nutella",
+    "brand": "Ferrero",
+    "ingredients": "Zucker, Palmöl, HASELNÜSSE (13%), MAGERMILCHPULVER (8,7 %), fettarmer Kakao (7,4%), Emulgator Lecithine (SOJA), Vanillin.",
+    "allergens": [
+      "en:milk",
+      "en:nuts",
+      "en:soybeans"
+    ],
+    "traces": [
+      "en:\u001fen:\u001fen:milk\u001f  \u001fen:nuts\u001f  \u001fen:soybeans\u001f"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4008400402222"
+  },
+  {
+    "barcode": "4006040007999",
+    "name": "Nuss-Nougat-Creme",
+    "brand": "Rapunzel, Bionella",
+    "ingredients": "Rohrzucker, Palmöl, Sonnenblumenöl, HASELNÜSSE 14%, Kakaopulver° stark entölt, SÜSSLUPINEN - MEHL, Bourbon Vanille.",
+    "allergens": [
+      "en:lupin",
+      "en:nuts"
+    ],
+    "traces": [
+      "en:milk",
+      "en:nuts",
+      "en:peanuts",
+      "en:sesame-seeds"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4006040007999"
+  },
+  {
+    "barcode": "4018087009331",
+    "name": "Nudossi ohne Palmöl",
+    "brand": "Nudossi",
+    "ingredients": "Zucker, 36% Haselnüsse, pflanzliches Öl (Sonnenblume), pflanzliches Fett (Shea, Kokos), fettarmes Kakaopulver, Magermilchpulver, Emulgatoren: Sonnenblumenlecithine; Salz",
+    "allergens": [
+      "en:milk",
+      "en:nuts"
+    ],
+    "traces": [
+      "en:gluten",
+      "en:nuts",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4018087009331"
+  },
+  {
+    "barcode": "5701977000097",
+    "name": "Organic Vegan Block",
+    "brand": "Naturli'",
+    "ingredients": "Sheaöl* (43%), Wasser, Kokosöl* (21%), Rapsöl* (11%), Salz, MANDELMUS* (1%), Emulgator (Lecithin*), Karottensaft*, Zitronensaft*, natürliches Sonnenblumenölaroma. *Aus kontrolliert biologischem Anbau.",
+    "allergens": [
+      "en:nuts"
+    ],
+    "traces": [],
+    "source_url": "https://world.openfoodfacts.org/product/5701977000097"
+  },
+  {
+    "barcode": "4337256894975",
+    "name": "Nuss-Nougat-Creme vegan",
+    "brand": "REWE Bio",
+    "ingredients": "Rohrzucker', Sonnenblumenöl, Haselnusskerne¹ 15%, fettarmes Kakaopulver' 9%, Illipefett, Emulgator (Lecithine¹), Bourbon-Vanilleextrakt aus kontrolliert biologischer Landwirtschaft. Kann Spuren von Milchprodukten, Soja und anderen Schalenfrüchten enthalten.",
+    "allergens": [
+      "en:nuts"
+    ],
+    "traces": [
+      "en:milk",
+      "en:nuts",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4337256894975"
+  },
+  {
+    "barcode": "4001518117316",
+    "name": "Prinzenrolle Schoko",
+    "brand": "De Beukelaer",
+    "ingredients": "Weizenmehl, Zucker, Palmfett, Weizenstärke, fettarmes Kakaopulver (5,5 %), Glukosesirup, Zartbitterschokolade (2,3 %) (Kakaomasse, Zucker, Emulgator (Lecithine)), Backtriebmittel (Ammoniumcarbonate, Natriumcarbonate), Salz, Erbsenprotein, Emulgator (Lecithine), Säureregulator (Natriumcarbonat). Kann Spuren enthalten von: Soja, Schalenfrüchten, Milch.",
+    "allergens": [
+      "en:gluten",
+      "en:milk",
+      "en:soybeans"
+    ],
+    "traces": [
+      "en:milk",
+      "en:nuts",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4001518117316"
+  },
+  {
+    "barcode": "4056489183631",
+    "name": "Pure Kornkraft Haferbrot",
+    "brand": "Grafschafter",
+    "ingredients": "Haferbrot mit 30% Haferkernen und 28,5% Ölsaaten. Zutatenliste: 30% Haferkerne, Wasser, 28,5% Ölsaaten (Leinsamen, Sonnenblumenkerne, Kürbiskerne), Apfelessig, Flohsamenschalen, 2% Haferflocken, Salz. Kann Spuren von Soja, Sesam und Schalenfrüchten enthalten. Vor Wärme schützen und trocken lagern.",
+    "allergens": [
+      "en:gluten"
+    ],
+    "traces": [
+      "en:nuts",
+      "en:sesame-seeds",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4056489183631"
+  },
+  {
+    "barcode": "5411188128588",
+    "name": "Skyr alternative",
+    "brand": "alpro",
+    "ingredients": "SOJABASIS (Wasser, geschälte SOJABOHNEN (15,7%)), Stabilisator (Pektine), Tricalciumcitrat, Säureregulatoren (Natriumcitrate, Citronensäure), natürliches Aroma, Antioxidationsmittel (stark tocopherolhaltige Extrakte, Fettsäureester der Ascorbinsäure), Meersalz, Vitamine (B12, D2), Joghurtkulturen (Str. thermophilus, L. bulgaricus).",
+    "allergens": [
+      "en:gluten",
+      "en:soybeans"
+    ],
+    "traces": [
+      "en:nuts"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/5411188128588"
+  },
+  {
+    "barcode": "5411188137993",
+    "name": "Danone ALPRO® Joghurt Soja Heidelbeere 400g",
+    "brand": "Danone Belux nv",
+    "ingredients": "Wasser, geschälte SOJABOHNEN (9,8%), Zucker, Heidelbeere (5,7%), Calcium (Tricalciumcitrat), Stabilisator (Pektine), färbendes Schwarzes Karottenkonzentrat, Karotten und Heidelbeerkonzentrat, natürliches Aroma, Säureregulatoren (Citronensäure, Natriumcitrate), Meersalz, Antioxidationsmittel (stark tocopherolhaltige Extrakte, Fettsäureester der Ascorbinsäure), Vitamine (B2, B12, D2), Joghurtkulturen (S. thermophilus, L. bulgaricus). Kann SPUREN VON SCHALENFRÜCHTEN enthalten.",
+    "allergens": [
+      "en:soybeans"
+    ],
+    "traces": [
+      "en:nuts"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/5411188137993"
+  },
+  {
+    "barcode": "4000521662103",
+    "name": "Vitalis Knuspermüsli Weniger Süß Knusper pur ohne Rosinen",
+    "brand": "Dr. Oetker Vitalis",
+    "ingredients": "58% Vollkorn-HAFERFLOCKEN, 10 % Sonnenblumenöl, Oligofruktose, Zucker, 7,4 % getrocknete WEIZENKEIME, WEIZENVOLLKORNMEHL, Reismehl, Glukosesirup, 1,6 % Honig, Salz, Aroma. Kann enthalten: SOJA, MILCH, MANDELN, HASELNÜSSE, CASHEWKERNE, PEKANNÜSSE.",
+    "allergens": [
+      "de:Weizenkeime",
+      "en:gluten",
+      "en:milk"
+    ],
+    "traces": [
+      "de:Nusse",
+      "en:milk",
+      "en:nuts",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4000521662103"
+  },
+  {
+    "barcode": "4061462043048",
+    "name": "Haltbare fettarme Bio-Milch 1,5 % Fett",
+    "brand": "Bio",
+    "ingredients": "",
+    "allergens": [],
+    "traces": [],
+    "source_url": "https://world.openfoodfacts.org/product/4061462043048"
+  },
+  {
+    "barcode": "4388840103942",
+    "name": "Natürliches Mineralwasser Medium",
+    "brand": "ja!",
+    "ingredients": "",
+    "allergens": [],
+    "traces": [],
+    "source_url": "https://world.openfoodfacts.org/product/4388840103942"
+  },
+  {
+    "barcode": "4337256601887",
+    "name": "Blütenhonig (flüssig)",
+    "brand": "REWE Bio",
+    "ingredients": "",
+    "allergens": [],
+    "traces": [],
+    "source_url": "https://world.openfoodfacts.org/product/4337256601887"
+  },
+  {
+    "barcode": "4075600055039",
+    "name": "4x Maultaschen traditionell schwäbisch",
+    "brand": "Bürger",
+    "ingredients": "28% Schweinefleisch, Hartweizengrieß, Wasser, Weißbrot (Weizenmehl, Wasser, Speisesalz, Hefe), Spinat, Speck, Vollei, Zwiebeln, Speisesalz, Petersilie, Dextrose, Gewürze, Stabilisator: Natriumcitrate, Gewürzextrakte (Enthält Sellerie), Rapsöl.",
+    "allergens": [
+      "en:celery",
+      "en:eggs",
+      "en:gluten"
+    ],
+    "traces": [
+      "en:milk",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4075600055039"
+  },
+  {
+    "barcode": "4061458236928",
+    "name": "Protein-Wraps",
+    "brand": "Goldrären",
+    "ingredients": "43 % Weizenmehl, Wasser, 15 % Proteinmischung (Weizenprotein, Erbsenprotein, Reisprotein), Rapsöl, Haferpflanzenfaser, Feuchthaltemittel: Glycerin; Leinmehl, Quinoamehl, Dextrose, Emulgator: Mono - und Diglyceride von Speisefettsäuren; jodiertes Speisesalz (Speisesalz, Kaliumjodat), Säureregulatoren: Äpfelsäure, Natriumacetate.",
+    "allergens": [
+      "de:Haferpflanzenfaser",
+      "de:Weizenprotein",
+      "en:gluten"
+    ],
+    "traces": [],
+    "source_url": "https://world.openfoodfacts.org/product/4061458236928"
+  },
+  {
+    "barcode": "4008366008858",
+    "name": "Pappardelle Crème Spinaci",
+    "brand": "Frosta",
+    "ingredients": "gegarte Bandnudeln (46%)(Wasser, Hartweizengrieẞ) \n,Cherrytomaten (12%), Wasser, Blattspinat (10%), Sahne (9%) (für AT: Rahm) ,Vollmilch ,Edamer (1,7%) ,Salz ,Butter ,Mehlschwitze (Weizenmehl, Sonnenblumenöl),Schnittlauch Speisequark,(für AT: Speisetopfen) Kartoffelstärke, Reismehl, schwarzer Pfeffer",
+    "allergens": [
+      "en:gluten",
+      "en:milk"
+    ],
+    "traces": [
+      "en:celery",
+      "en:crustaceans",
+      "en:eggs",
+      "en:fish",
+      "en:gluten",
+      "en:molluscs",
+      "en:mustard",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/4008366008858"
+  },
+  {
+    "barcode": "8076809512268",
+    "name": "Girandole Torsades Nº34 Nudeln",
+    "brand": "Barilla",
+    "ingredients": "_Hartweizengrieß_, Wasser",
+    "allergens": [
+      "en:gluten"
+    ],
+    "traces": [
+      "de:Moutarde",
+      "en:mustard",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/8076809512268"
+  },
+  {
+    "barcode": "8076808050440",
+    "name": "Barilla Maccheroni Nr.44",
+    "brand": "Barilla",
+    "ingredients": "HARTWEIZENGRIESS.",
+    "allergens": [
+      "en:gluten"
+    ],
+    "traces": [
+      "en:mustard",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/8076808050440"
+  },
+  {
+    "barcode": "8076809523738",
+    "name": "Barilla Collezione Lasagne Nr. 189",
+    "brand": "Barilla",
+    "ingredients": "Hartweizengrieß, Wasser\r\nKann Spuren von Sojabohnen, Ei, und Senf enthalten.",
+    "allergens": [
+      "en:gluten"
+    ],
+    "traces": [
+      "en:eggs",
+      "en:gluten",
+      "en:mustard",
+      "en:soybeans"
+    ],
+    "source_url": "https://world.openfoodfacts.org/product/8076809523738"
+  }
+]
