@@ -1,0 +1,32 @@
+# Runs the Robot Framework acceptance tests on every push and pull request.
+# The Robot report (log.html, report.html) is kept for every run as an artifact.
+name: Acceptance tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Flask and Robot Framework
+        run: pip install -r requirements.txt
+
+      - name: Run Robot acceptance tests
+        run: robot --outputdir results tests/
+
+      - name: Keep the Robot report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: robot-report
+          path: results/
