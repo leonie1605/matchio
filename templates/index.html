@@ -119,6 +119,22 @@
           {% endif %}
         </div>
       </section>
+
+      <section class="example-products" aria-labelledby="example-products-heading">
+        <h2 id="example-products-heading">Try an example product</h2>
+        <div class="example-grid">
+          {% for product in example_products %}
+            <form class="example-product-form" method="post">
+              <input type="hidden" name="profile" value="nut allergy">
+              <input type="hidden" name="barcode" value="{{ product.barcode }}">
+              <button class="example-product-tile" type="submit">
+                <span class="example-product-name">{{ product.name }}</span>
+                <span class="example-product-barcode">{{ product.barcode }}</span>
+              </button>
+            </form>
+          {% endfor %}
+        </div>
+      </section>
     </main>
   </body>
 </html>

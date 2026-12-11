@@ -1,9 +1,13 @@
+import json
+from pathlib import Path
+
 from flask import Flask, render_template, request
 
 from checker import check_product, find_product
 
 
 app = Flask(__name__)
+PRODUCTS_PATH = Path(__file__).parent / "data" / "products.json"
 
 
 def _format_tags(product, key):
@@ -31,6 +35,13 @@ def index():
     allergens = "–"
     traces = "–"
 
+    with PRODUCTS_PATH.open(encoding="utf-8") as products_file:
+        products = json.load(products_file)
+    example_products = [
+        {"name": product["name"], "barcode": product["barcode"]}
+        for product in products
+    ]
+
     if request.method == "POST":
         barcode = request.form.get("barcode", "").strip()
         profile = request.form.get("profile", "")
@@ -51,6 +62,7 @@ def index():
         reason=reason,
         allergens=allergens,
         traces=traces,
+        example_products=example_products,
     )
 
 

@@ -304,6 +304,64 @@ h1 {
   line-height: 1.45;
 }
 
+.example-products {
+  margin-top: 32px;
+}
+
+.example-products h2 {
+  margin: 0 0 18px;
+  font-family: "Fredoka", system-ui, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.example-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.example-product-form {
+  margin: 0;
+}
+
+.example-product-tile {
+  display: flex;
+  width: 100%;
+  min-height: 94px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #e8e4d8;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #142418;
+  text-align: left;
+  cursor: pointer;
+}
+
+.example-product-tile:hover {
+  border-color: #64b04f;
+}
+
+.example-product-tile:focus-visible {
+  outline: 3px solid rgba(47, 110, 39, 0.25);
+  outline-offset: 2px;
+}
+
+.example-product-name {
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.example-product-barcode {
+  color: #777777;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
 @media (max-width: 640px) {
   .header-inner {
     width: min(100% - 32px, 1120px);
@@ -335,5 +393,9 @@ h1 {
 
   .result-card {
     padding: 22px 18px;
+  }
+
+  .example-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
