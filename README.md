@@ -12,7 +12,7 @@ Matchio checks whether a food product fits a nut-allergy profile. Enter a barcod
 5. Stop the app with `Ctrl + C`.
 
 ## Run the tests
-- Locally: `robot --outputdir results tests/` (report in `results/report.html`)
+- Locally: `robot --outputdir results tests/` (report in `results/report.html`) If `robot` is not found, run `python -m robot -d results tests/` instead.
 - Automatically: GitHub Actions runs the same tests on every push and pull request (tab **Actions**, workflow "Acceptance tests").
 
 ## What the tests check
