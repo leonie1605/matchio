@@ -5,29 +5,78 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Matchio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   </head>
   <body>
-    <main>
-      <h1>Matchio</h1>
-      <p><strong>Student prototype – not for real allergy decisions.</strong></p>
-      <form method="post">
-        <label for="profile">Profile</label>
-        <select id="profile" name="profile">
-          <option value="nut allergy" {% if profile == "nut allergy" %}selected{% endif %}>
-            Nut allergy
-          </option>
-        </select>
-        <label for="barcode">Barcode</label>
-        <input id="barcode" name="barcode" type="text" value="{{ barcode }}" required>
-        <button type="submit">Check product</button>
-      </form>
-      {% if result %}
-        <section aria-live="polite">
-          <h2>{{ product_name }}</h2>
-          <p><strong>Result:</strong> {{ result }}</p>
-          <p><strong>Reason:</strong> {{ reason }}</p>
-        </section>
-      {% endif %}
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <img
+            class="brand-logo"
+            src="{{ url_for('static', filename='logo.png') }}"
+            alt=""
+            width="46"
+            height="40"
+          >
+          <div class="brand-copy">
+            <span class="wordmark">Matchio</span>
+            <span class="slogan">Food that matches you.</span>
+          </div>
+        </div>
+        <p class="prototype-badge">Student prototype · not for real allergy decisions</p>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="checker-card" aria-labelledby="checker-heading">
+        <h1 id="checker-heading">Is this product safe for you?</h1>
+
+        <form method="post">
+          <input type="hidden" name="profile" value="nut allergy">
+
+          <fieldset class="step">
+            <legend><span>1</span> · Choose your profile</legend>
+            <div class="profile-options">
+              <button class="profile-pill profile-pill-selected" type="button" aria-pressed="true">
+                Nut allergy
+              </button>
+              <button class="profile-pill" type="button" disabled>Vegan · soon</button>
+              <button class="profile-pill" type="button" disabled>Gluten-free · soon</button>
+              <button class="profile-pill" type="button" disabled>Lactose-free · soon</button>
+            </div>
+          </fieldset>
+
+          <div class="step barcode-step">
+            <label class="step-label" for="barcode">
+              <span>2</span> · Enter a barcode or pick a product below
+            </label>
+            <div class="barcode-controls">
+              <input
+                id="barcode"
+                name="barcode"
+                type="text"
+                value="{{ barcode }}"
+                required
+              >
+              <button class="check-button" type="submit">Check product</button>
+            </div>
+          </div>
+        </form>
+
+        {% if result %}
+          <section class="result" aria-live="polite">
+            <h2>{{ product_name }}</h2>
+            <p><strong>Result:</strong> {{ result }}</p>
+            <p><strong>Reason:</strong> {{ reason }}</p>
+          </section>
+        {% endif %}
+      </section>
     </main>
   </body>
 </html>
