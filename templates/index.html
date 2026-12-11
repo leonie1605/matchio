@@ -69,13 +69,55 @@
           </div>
         </form>
 
-        {% if result %}
-          <section class="result" aria-live="polite">
-            <h2>{{ product_name }}</h2>
-            <p><strong>Result:</strong> {{ result }}</p>
-            <p><strong>Reason:</strong> {{ reason }}</p>
-          </section>
-        {% endif %}
+        <div class="result" aria-live="polite">
+          {% if result %}
+            {% if result == "does not fit" %}
+              {% set result_class = "does-not-fit" %}
+              {% set result_icon = "✕" %}
+            {% elif result == "cannot be verified" %}
+              {% set result_class = "cannot-be-verified" %}
+              {% set result_icon = "?" %}
+            {% else %}
+              {% set result_class = "fits" %}
+              {% set result_icon = "✓" %}
+            {% endif %}
+
+            <section class="result-card result-card--{{ result_class }}">
+              <div class="result-heading">
+                <span class="result-icon" aria-hidden="true">{{ result_icon }}</span>
+                <div>
+                  <h2>{{ result }}</h2>
+                  <p class="product-name">{{ product_name }}</p>
+                </div>
+              </div>
+
+              <p class="result-reason"><strong>Reason:</strong> {{ reason }}</p>
+
+              <dl class="result-details">
+                <div>
+                  <dt>Allergen list</dt>
+                  <dd>{{ allergens }}</dd>
+                </div>
+                <div>
+                  <dt>Trace warning</dt>
+                  <dd>{{ traces }}</dd>
+                </div>
+                <div>
+                  <dt>Barcode</dt>
+                  <dd>{{ barcode }}</dd>
+                </div>
+                <div>
+                  <dt>Profile</dt>
+                  <dd>{{ profile }}</dd>
+                </div>
+              </dl>
+            </section>
+          {% else %}
+            <div class="result-placeholder">
+              Your result will appear here, with the reason and the allergen details.
+            </div>
+          {% endif %}
+        </div>
       </section>
     </main>
   </body>

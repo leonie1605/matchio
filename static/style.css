@@ -201,18 +201,107 @@ h1 {
 
 .result {
   margin-top: 32px;
-  padding-top: 28px;
-  border-top: 1px solid #e8e4d8;
 }
 
-.result h2 {
-  margin: 0 0 12px;
-  font-size: 24px;
-}
-
-.result p {
-  margin: 6px 0;
+.result-placeholder {
+  padding: 24px;
+  border: 2px dashed #d8d2c5;
+  border-radius: 14px;
+  color: #777777;
   line-height: 1.55;
+  text-align: center;
+}
+
+.result-card {
+  padding: 26px;
+  border-radius: 16px;
+}
+
+.result-card--does-not-fit {
+  background: #fbe9e4;
+  color: #b23a26;
+}
+
+.result-card--cannot-be-verified {
+  background: #eef0f2;
+  color: #4f5b66;
+}
+
+.result-card--fits {
+  background: #e8f4e1;
+  color: #2f6e27;
+}
+
+.result-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.result-icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: inherit;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.result-heading h2 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.product-name {
+  margin: 4px 0 0;
+  color: #142418;
+  line-height: 1.55;
+}
+
+.result-reason {
+  margin: 20px 0;
+  color: #142418;
+  line-height: 1.55;
+}
+
+.result-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(20, 36, 24, 0.12);
+  border-radius: 10px;
+  background: rgba(20, 36, 24, 0.12);
+}
+
+.result-details div {
+  min-width: 0;
+  padding: 12px 14px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.result-details dt {
+  margin-bottom: 4px;
+  color: #4f5b66;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.result-details dd {
+  margin: 0;
+  color: #142418;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
 }
 
 @media (max-width: 640px) {
@@ -242,5 +331,9 @@ h1 {
 
   .check-button {
     width: 100%;
+  }
+
+  .result-card {
+    padding: 22px 18px;
   }
 }
