@@ -43,7 +43,7 @@ def check_product(barcode, profile):
     if not isinstance(allergens, list) or not isinstance(traces, list):
         return {
             "result": "cannot be verified",
-            "reason": "Allergen or trace information is missing.",
+            "reason": "No allergen data available for this product.",
         }
 
     if _contains_nut_tag(allergens):
@@ -58,7 +58,7 @@ def check_product(barcode, profile):
     if not allergens and not traces:
         return {
             "result": "cannot be verified",
-            "reason": "Allergen and trace information is empty.",
+            "reason": "No allergen data available for this product.",
         }
 
     return {
