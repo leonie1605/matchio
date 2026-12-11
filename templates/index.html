@@ -1,0 +1,157 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matchio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <img
+            class="brand-logo"
+            src="{{ url_for('static', filename='logo.png') }}"
+            alt=""
+            width="46"
+            height="40"
+          >
+          <div class="brand-copy">
+            <span class="wordmark">Matchio</span>
+            <span class="slogan">Food that matches you.</span>
+          </div>
+        </div>
+        <p class="prototype-badge">Student prototype · not for real allergy decisions</p>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="checker-card" aria-labelledby="checker-heading">
+        <h1 id="checker-heading">Is this product safe for you?</h1>
+
+        <form method="post">
+          <input type="hidden" name="profile" value="nut allergy">
+
+          <fieldset class="step">
+            <legend><span>1</span> · Choose your profile</legend>
+            <div class="profile-options">
+              <button class="profile-pill profile-pill-selected" type="button" aria-pressed="true">
+                Nut allergy
+              </button>
+              <button class="profile-pill" type="button" disabled>Vegan · soon</button>
+              <button class="profile-pill" type="button" disabled>Gluten-free · soon</button>
+              <button class="profile-pill" type="button" disabled>Lactose-free · soon</button>
+            </div>
+          </fieldset>
+
+          <div class="step barcode-step">
+            <label class="step-label" for="barcode">
+              <span>2</span> · Enter a barcode or pick a product below
+            </label>
+            <div class="barcode-controls">
+              <input
+                id="barcode"
+                name="barcode"
+                type="text"
+                value="{{ barcode }}"
+                required
+              >
+              <button class="check-button" type="submit">Check product</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="result" aria-live="polite">
+          {% if result %}
+            {% if result == "does not fit" %}
+              {% set result_class = "does-not-fit" %}
+              {% set result_icon = "✕" %}
+            {% elif result == "cannot be verified" %}
+              {% set result_class = "cannot-be-verified" %}
+              {% set result_icon = "?" %}
+            {% else %}
+              {% set result_class = "fits" %}
+              {% set result_icon = "✓" %}
+            {% endif %}
+
+            <section class="result-card result-card--{{ result_class }}">
+              <div class="result-heading">
+                <span class="result-icon" aria-hidden="true">{{ result_icon }}</span>
+                <div>
+                  <h2>{{ result }}</h2>
+                  <p class="product-name">{{ product_name }}</p>
+                </div>
+              </div>
+
+              <p class="result-reason"><strong>Reason:</strong> {{ reason }}</p>
+
+              <dl class="result-details">
+                <div>
+                  <dt>Allergen list</dt>
+                  <dd>{{ allergens }}</dd>
+                </div>
+                <div>
+                  <dt>Trace warning</dt>
+                  <dd>{{ traces }}</dd>
+                </div>
+                <div>
+                  <dt>Barcode</dt>
+                  <dd>{{ barcode }}</dd>
+                </div>
+                <div>
+                  <dt>Profile</dt>
+                  <dd>{{ profile }}</dd>
+                </div>
+              </dl>
+            </section>
+            <a
+              href="/"
+              style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 44px;
+                margin-top: 16px;
+                padding: 0 18px;
+                border: 1px solid #2F6E27;
+                border-radius: 8px;
+                background: #ffffff;
+                color: #2F6E27;
+                font-weight: 700;
+                text-decoration: none;
+              "
+            >New check</a>
+          {% else %}
+            <div class="result-placeholder">
+              Your result will appear here, with the reason and the allergen details.
+            </div>
+          {% endif %}
+        </div>
+      </section>
+
+      <section class="example-products" aria-labelledby="example-products-heading">
+        <h2 id="example-products-heading">Try an example product</h2>
+        <div class="example-grid">
+          {% for product in example_products %}
+            <form class="example-product-form" method="post">
+              <input type="hidden" name="profile" value="nut allergy">
+              <input type="hidden" name="barcode" value="{{ product.barcode }}">
+              <button class="example-product-tile" type="submit">
+                <span class="example-product-name">{{ product.name }}</span>
+                <span class="example-product-barcode">{{ product.barcode }}</span>
+              </button>
+            </form>
+          {% endfor %}
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

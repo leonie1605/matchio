@@ -1,44 +1,28 @@
-from flask import Flask, render_template_string, request
+import json
+from pathlib import Path
+
+from flask import Flask, render_template, request
 
 from checker import check_product, find_product
 
 
 app = Flask(__name__)
+PRODUCTS_PATH = Path(__file__).parent / "data" / "products.json"
 
-TEMPLATE = """
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Matchio</title>
-  </head>
-  <body>
-    <main>
-      <h1>Matchio</h1>
-      <p><strong>Student prototype – not for real allergy decisions.</strong></p>
-      <form method="post">
-        <label for="profile">Profile</label>
-        <select id="profile" name="profile">
-          <option value="nut allergy" {% if profile == "nut allergy" %}selected{% endif %}>
-            Nut allergy
-          </option>
-        </select>
-        <label for="barcode">Barcode</label>
-        <input id="barcode" name="barcode" type="text" value="{{ barcode }}" required>
-        <button type="submit">Check product</button>
-      </form>
-      {% if result %}
-        <section aria-live="polite">
-          <h2>{{ product_name }}</h2>
-          <p><strong>Result:</strong> {{ result }}</p>
-          <p><strong>Reason:</strong> {{ reason }}</p>
-        </section>
-      {% endif %}
-    </main>
-  </body>
-</html>
-"""
+
+def _format_tags(product, key):
+    if product is None:
+        return "–"
+
+    tags = product.get(key)
+    if tags is None:
+        return "–"
+    if not isinstance(tags, list):
+        return "–"
+    if not tags:
+        return "none listed"
+
+    return ", ".join(str(tag).removeprefix("en:") for tag in tags)
 
 
 @app.route("/", methods=["GET", "POST"])
@@ -48,6 +32,15 @@ def index():
     product_name = ""
     result = ""
     reason = ""
+    allergens = "–"
+    traces = "–"
+
+    with PRODUCTS_PATH.open(encoding="utf-8") as products_file:
+        products = json.load(products_file)
+    example_products = [
+        {"name": product["name"], "barcode": product["barcode"]}
+        for product in products
+    ]
 
     if request.method == "POST":
         barcode = request.form.get("barcode", "").strip()
@@ -55,16 +48,21 @@ def index():
         check = check_product(barcode, profile)
         product = find_product(barcode)
         product_name = product.get("name", "Unknown product") if product else "Unknown product"
+        allergens = _format_tags(product, "allergens")
+        traces = _format_tags(product, "traces")
         result = check["result"]
         reason = check["reason"]
 
-    return render_template_string(
-        TEMPLATE,
+    return render_template(
+        "index.html",
         barcode=barcode,
         profile=profile,
         product_name=product_name,
         result=result,
         reason=reason,
+        allergens=allergens,
+        traces=traces,
+        example_products=example_products,
     )
 
 
